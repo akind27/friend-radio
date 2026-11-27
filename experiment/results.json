@@ -1,0 +1,32 @@
+{
+  "traffic": "synthetic",
+  "generated_at": "2026-11-27T15:38:28.293591Z",
+  "variants": {
+    "choose": {
+      "n": 73,
+      "sum": 40.0,
+      "sum_squares": 40.0
+    },
+    "control": {
+      "n": 87,
+      "sum": 70.0,
+      "sum_squares": 70.0
+    }
+  },
+  "comparison": {
+    "lift": -0.3189823874755382,
+    "ci_low": -0.4784985910163756,
+    "ci_high": -0.15946618393470083,
+    "chance_to_win": 4.4400794551757716e-05
+  },
+  "observed_browser_totals": {
+    "continuous": {
+      "listeners": 87,
+      "finished": 70
+    },
+    "choose": {
+      "listeners": 73,
+      "finished": 40
+    }
+  }
+}

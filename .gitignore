@@ -1,0 +1,8 @@
+node_modules/
+.local/
+.env
+.DS_Store
+test-results/
+
+.synthetic-data/
+synthetic-run.json

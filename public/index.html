@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f1e6" />
+    <title>Friend Radio — Your station</title>
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/radio.css" />
+    <script type="module" src="/radio.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="mast-inner">
+        <a class="brand" href="/" aria-label="Friend Radio home"
+          ><span class="brandmark" aria-hidden="true">◖<i></i>◗</span>friend
+          radio<span class="branddot">.</span></a
+        >
+        <nav aria-label="Station navigation">
+          <a class="here" href="#station">Station</a
+          ><button id="circle">My circle</button>
+        </nav>
+        <button class="recordkey" id="record">
+          <span aria-hidden="true" class="rec-dot"></span>Record a clip
+        </button>
+      </div>
+    </header>
+    <main id="station">
+      <div class="edition">
+        <span><i class="statuslamp"></i> PRIVATE STATION</span
+        ><span id="editionDate"></span>
+      </div>
+      <section class="feature" aria-labelledby="mixTitle">
+        <div class="deck" aria-hidden="true">
+          <div class="platter"><i></i></div>
+          <img
+            class="cover"
+            src="/media/sleeve.webp"
+            width="820"
+            height="820"
+            alt=""
+          /><span class="sleeve-tag">FR<span>●</span>FM</span>
+        </div>
+        <div class="mix">
+          <h1 id="mixTitle">The Daily<br /><em>Frequency.</em></h1>
+          <p class="lead">A little of everyone’s day, in their own words.</p>
+          <div class="facts">
+            <span class="faces" id="faces"></span
+            ><span id="mixMeta">Tuning in…</span>
+          </div>
+          <div class="transport">
+            <button class="playkey" id="master" disabled>
+              <span class="play-icon" aria-hidden="true"></span
+              ><span id="playLabel">Play the mix</span></button
+            ><button
+              class="skip"
+              id="skip"
+              aria-label="Next clip"
+              title="Next clip"
+              disabled
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="m5 4 12 8-12 8zM18 4h2v16h-2z" />
+              </svg>
+            </button>
+          </div>
+          <div id="progress" hidden>
+            <label for="seek" id="playingName"></label>
+            <div class="seekline">
+              <input
+                type="range"
+                id="seek"
+                value="0"
+                min="0"
+                max="1000"
+                aria-label="Seek within clip"
+              /><span id="clock">0:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="lineup" aria-labelledby="lineupTitle">
+        <div class="linehead">
+          <h2 id="lineupTitle">On the air<span>.</span></h2>
+          <span class="mono" id="lineMeta">THE LINEUP</span>
+        </div>
+        <div id="tracks"></div>
+        <p class="sample" id="sample" hidden>
+          Sample station · Fictional friends and synthesized voices. Record a
+          clip to start your circle’s mix.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <strong>FR<span>●</span>FM</strong><span>A station for your circle.</span>
+    </footer>
+    <audio id="player" preload="metadata"></audio>
+    <dialog id="dialog">
+      <div class="dialog-bar">
+        <span class="mono">FRIEND RADIO</span
+        ><button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+    <div role="status" aria-live="polite" id="notice"></div>
+  </body>
+</html>

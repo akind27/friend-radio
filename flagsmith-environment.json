@@ -1,0 +1,46 @@
+{
+  "api_key": "offline-friend-radio-fixture",
+  "name": "Local station",
+  "project": {
+    "name": "Friend Radio",
+    "organisation": {
+      "feature_analytics": false,
+      "name": "Local",
+      "id": 1,
+      "persist_trait_data": true,
+      "stop_serving_flags": false
+    },
+    "id": 1,
+    "hide_disabled_flags": false,
+    "segments": []
+  },
+  "segment_overrides": [],
+  "id": 1,
+  "feature_states": [
+    {
+      "multivariate_feature_state_values": [
+        {
+          "id": 1,
+          "multivariate_feature_option": {
+            "id": 1,
+            "value": "choose",
+            "key": "choose"
+          },
+          "percentage_allocation": 50,
+          "mv_fs_value_uuid": "ab67b4af-6435-4607-8a46-9f7d66752532"
+        }
+      ],
+      "feature_state_value": "continuous",
+      "django_id": 1,
+      "featurestate_uuid": "c1c1c1c1-c1c1-c1c1-c1c1-c1c1c1c1c1c1",
+      "feature": {
+        "name": "mix_entry",
+        "type": "MULTIVARIATE",
+        "id": 10
+      },
+      "feature_segment": null,
+      "enabled": true
+    }
+  ],
+  "identity_overrides": []
+}
